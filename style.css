@@ -1,0 +1,64 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background-color: #f9f9f9;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background-color: #333;
+  color: white;
+  align-items: center;
+}
+.logo {
+  width: 50px;
+  height: 50px;
+}
+.login-btn {
+  color: white;
+  text-decoration: none;
+  padding: 5px 10px;
+}
+#cart-count {
+  background: orange;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 20px;
+  justify-content: center;
+}
+.product {
+  background: white;
+  width: 200px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+  border-radius: 8px;
+}
+.product img {
+  width: 100%;
+  height: 150px;
+}
+.footer {
+  background: #eee;
+  padding: 20px;
+  text-align: center;
+}
+.login-box {
+  width: 300px;
+  margin: 100px auto;
+  padding: 30px;
+  background: #fff;
+  box-shadow: 0 0 10px gray;
+}
+.login-box input {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+}
